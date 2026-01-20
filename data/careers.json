@@ -1,0 +1,107 @@
+{
+  "careers": [
+    {
+      "id": 1,
+      "title": "Software Developer",
+      "domain": "Information Technology",
+      "description": "Design, develop, and maintain software applications",
+      "required_skills": {
+        "technical": ["programming", "data structures", "algorithms", "version control", "databases"],
+        "soft": ["problem solving", "teamwork", "communication"]
+      },
+      "education": ["B.Tech/B.E in CS/IT", "BCA", "MCA"],
+      "salary_range": "4-25 LPA",
+      "growth_outlook": "High",
+      "learning_path": [
+        {"stage": "Beginner", "skills": ["Python/Java basics", "HTML/CSS", "Git"], "duration": "3 months"},
+        {"stage": "Intermediate", "skills": ["Data Structures", "Databases", "APIs"], "duration": "4 months"},
+        {"stage": "Advanced", "skills": ["System Design", "Cloud Services", "DevOps"], "duration": "6 months"}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "domain": "Data Science & AI",
+      "description": "Analyze complex data to help organizations make decisions",
+      "required_skills": {
+        "technical": ["python", "statistics", "machine learning", "sql", "data visualization"],
+        "soft": ["analytical thinking", "communication", "curiosity"]
+      },
+      "education": ["B.Tech/B.E", "M.Tech", "Statistics/Mathematics degree"],
+      "salary_range": "6-30 LPA",
+      "growth_outlook": "Very High",
+      "learning_path": [
+        {"stage": "Beginner", "skills": ["Python", "Statistics", "SQL"], "duration": "3 months"},
+        {"stage": "Intermediate", "skills": ["Machine Learning", "Data Visualization", "Pandas"], "duration": "4 months"},
+        {"stage": "Advanced", "skills": ["Deep Learning", "NLP", "Big Data"], "duration": "6 months"}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Electronics Engineer",
+      "domain": "Core Engineering",
+      "description": "Design and develop electronic equipment and systems",
+      "required_skills": {
+        "technical": ["circuit design", "embedded systems", "PCB design", "VLSI", "signal processing"],
+        "soft": ["attention to detail", "problem solving", "teamwork"]
+      },
+      "education": ["B.Tech/B.E in ECE/EEE"],
+      "salary_range": "4-15 LPA",
+      "growth_outlook": "Moderate",
+      "learning_path": [
+        {"stage": "Beginner", "skills": ["Basic Electronics", "Circuit Analysis", "C Programming"], "duration": "3 months"},
+        {"stage": "Intermediate", "skills": ["Microcontrollers", "PCB Design", "MATLAB"], "duration": "4 months"},
+        {"stage": "Advanced", "skills": ["VLSI Design", "Embedded Linux", "IoT"], "duration": "6 months"}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Product Manager",
+      "domain": "Management",
+      "description": "Lead product development from conception to launch",
+      "required_skills": {
+        "technical": ["product analytics", "basic coding knowledge", "prototyping tools"],
+        "soft": ["leadership", "communication", "strategic thinking", "user empathy"]
+      },
+      "education": ["Any Engineering degree", "MBA preferred"],
+      "salary_range": "10-40 LPA",
+      "growth_outlook": "High",
+      "learning_path": [
+        {"stage": "Beginner", "skills": ["Product Fundamentals", "User Research", "Analytics"], "duration": "3 months"},
+        {"stage": "Intermediate", "skills": ["Roadmapping", "Stakeholder Management", "Metrics"], "duration": "4 months"},
+        {"stage": "Advanced", "skills": ["Strategy", "Leadership", "Go-to-Market"], "duration": "6 months"}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cybersecurity Analyst",
+      "domain": "Information Security",
+      "description": "Protect organizations from cyber threats and attacks",
+      "required_skills": {
+        "technical": ["networking", "security tools", "ethical hacking", "cryptography", "incident response"],
+        "soft": ["analytical thinking", "attention to detail", "continuous learning"]
+      },
+      "education": ["B.Tech/B.E in CS/IT/ECE", "Certifications like CEH, CISSP"],
+      "salary_range": "5-20 LPA",
+      "growth_outlook": "Very High",
+      "learning_path": [
+        {"stage": "Beginner", "skills": ["Networking Basics", "Linux", "Security Fundamentals"], "duration": "3 months"},
+        {"stage": "Intermediate", "skills": ["Ethical Hacking", "SIEM Tools", "Vulnerability Assessment"], "duration": "4 months"},
+        {"stage": "Advanced", "skills": ["Penetration Testing", "Incident Response", "Cloud Security"], "duration": "6 months"}
+      ]
+    }
+  ],
+  "skill_categories": {
+    "technical": ["programming", "data analysis", "networking", "database", "cloud", "embedded systems"],
+    "soft": ["communication", "leadership", "teamwork", "problem solving", "creativity", "time management"]
+  },
+  "domains": [
+    "Information Technology",
+    "Data Science & AI",
+    "Core Engineering",
+    "Management",
+    "Information Security",
+    "Healthcare",
+    "Finance"
+  ]
+}
